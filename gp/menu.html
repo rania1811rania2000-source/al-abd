@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | El Abd Patisserie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="back-link" style="color:white; text-decoration:none;">&larr; Back to Home</a>
+            <div class="logo-wrapper">
+                <img src="logo.jpg" alt="Logo" class="main-logo">
+            </div>
+        </nav>
+    </header>
+
+    <main class="menu-page-container">
+        <h1 class="menu-main-title">Our Sweet Menu</h1>
+
+        <div class="selection-box">
+            <h3>Quick Selection</h3>
+            <div class="selection-controls">
+                <select id="product-select" onchange="updatePriceDisplay()">
+                    <option value="" data-price="0">-- Select an Item --</option>
+                    <option value="Basbousa Plain" data-price="120">Basbousa Plain (120 EGP)</option>
+                    <option value="Kunafa Cream" data-price="150">Kunafa Cream (150 EGP)</option>
+                    <option value="Chocolate Cake" data-price="350">Chocolate Cake (350 EGP)</option>
+                    <option value="Gateau Box" data-price="220">Gateau Box (220 EGP)</option>
+                    <option value="Mille-feuille" data-price="45">Mille-feuille (45 EGP)</option>
+                </select>
+                <div class="price-tag">Price: <span id="current-item-price">0</span> EGP</div>
+                <button class="add-btn-large" onclick="addSelectedToCart()">Add to My Order</button>
+            </div>
+        </div>
+
+        <div class="text-menu-list">
+            <h2 class="category-title">Oriental Delights</h2>
+            
+            <div class="menu-text-item">
+                <div class="item-info">
+                    <h3>Basbousa Plain</h3>
+                    <p>Rich semolina with premium ghee</p>
+                </div>
+                <div class="item-action">
+                    <span class="price">120 EGP</span>
+                    <button class="add-btn-small" onclick="addToCart(120)">Add</button>
+                </div>
+            </div>
+
+            <div class="menu-text-item">
+                <div class="item-info">
+                    <h3>Kunafa with Cream</h3>
+                    <p>Classic crispy kunafa with fresh filling</p>
+                </div>
+                <div class="item-action">
+                    <span class="price">150 EGP</span>
+                    <button class="add-btn-small" onclick="addToCart(150)">Add</button>
+                </div>
+            </div>
+
+            <h2 class="category-title">Cakes & Pastries</h2>
+            
+            <div class="menu-text-item">
+                <div class="item-info">
+                    <h3>Chocolate Cake</h3>
+                    <p>Decadent layers of dark chocolate</p>
+                </div>
+                <div class="item-action">
+                    <span class="price">350 EGP</span>
+                    <button class="add-btn-small" onclick="addToCart(350)">Add</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="cart-box" class="order-summary-box">
+            <h3>Order Summary</h3>
+            <div class="summary-line">Items Total: <span id="items-total">0.00</span> EGP</div>
+            <div class="summary-line">Shipping: <span id="shipping-fees">0.00</span> EGP</div>
+            <div class="summary-line grand-total">Total: <span id="grand-total">0.00</span> EGP</div>
+            <button onclick="resetCart()" class="reset-button">Clear Order</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

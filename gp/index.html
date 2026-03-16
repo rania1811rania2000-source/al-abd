@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Abd Patisserie | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo-wrapper">
+                <img src="pic/logo.jpg" alt="Logo" class="main-logo">
+            </div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#best-sellers">Best Sellers</a></li> <li><a href="#offers">Offers</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to El Abd Patisserie</h1>
+            <p>Pure Sweetness in Every Bite</p>
+            <button class="btn-primary" onclick="location.href='menu.html'">Order Now</button>
+        </div>
+    </section>
+
+    <section id="best-sellers">
+        <h2 class="section-title">Best Sellers</h2>
+        <div class="offers-grid">
+            <div class="card">
+                <img src="pic/oriental.webp" alt="Best Seller 1" class="card-img">
+                <h3>Oriental Mix</h3>
+                <p>The authentic taste of Egyptian sweets.</p>
+            </div>
+            <div class="card">
+                <img src="pic/fudge.png" alt="Best Seller 2" class="card-img">
+                <h3>Fudge Cake</h3>
+                <p>Rich chocolate layers with smooth cream.</p>
+            </div>
+            <div class="card">
+                <img src="pic/basbousa.png" alt="Best Seller 3" class="card-img">
+                <h3>Premium Nuts Basbousa</h3>
+                <p>Loaded with almonds and hazelnuts.</p>
+            </div>
+            <div class="card">
+                <img src="pic/mixed.png" alt="Best Seller 4" class="card-img">
+                <h3>Mixed Gateaux</h3>
+                <p>A collection of our finest French pastries.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="offers">
+        <h2 class="section-title">Special Offers</h2>
+        <div class="offers-grid">
+            <div class="card">
+                <img src="pic/offer1.png" alt="Offer 1" class="card-img">
+                <h3>Mega Mix Box</h3>
+                <p>Get a variety of our best sweets in one box.</p>
+            </div>
+            <div class="card">
+                <img src="pic/offer2.png" alt="Offer 2" class="card-img">
+                <h3>Morning Pastries</h3>
+                <p>30% off on all donuts before 11 AM.</p>
+            </div>
+            <div class="card">
+                <img src="pic/offer3.png" alt="Offer 3" class="card-img">
+                <h3>Family Feast</h3>
+                <p>Perfect for large gatherings and celebrations.</p>
+            </div>
+            <div class="card">
+                <img src="pic/offer4.png" alt="Offer 4" class="card-img">
+                <h3>Weekend Treat</h3>
+                <p>Free delivery on orders above $50.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews-section">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="offers-grid">
+            <div class="card review-card">
+                <p class="review-text">"The best basbousa I've ever tasted in Egypt! High quality and very fresh."</p>
+                <h4 class="customer-name">- Ahmed Ali</h4>
+            </div>
+            <div class="card review-card">
+                <p class="review-text">"Excellent service and the chocolate cake was absolutely divine."</p>
+                <h4 class="customer-name">- Sara Mohamed</h4>
+            </div>
+            <div class="card review-card">
+                <p class="review-text">"Always my first choice for family occasions. Highly recommended!"</p>
+                <h4 class="customer-name">- Mona Hassan</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="story">
+        <div class="story-flex">
+            <div class="story-img-container">
+                <img src="pic/story.jpg" alt="Our Story" class="story-img">
+            </div>
+            <div class="text-block">
+                <h2>Our Story</h2>
+                <p>The journey of El Abd Confectionery began in the heart of Cairo, specifically in 1974, with the opening of its first branch in downtown Cairo on Talaat Harb Street. That year marked the true beginning of El Abd's history and the establishment of a prominent name in the Eastern and Western confectionery, pastry, and ice cream industry. In 1996, another branch opened on 26th of July Street, also in downtown Cairo.
+
+From the very beginning, our primary goal has been to share joy and happiness with our customers on various occasions and to bring smiles to the faces of Egyptian families with our diverse range of high-quality products.
+
+Our pastries—such as pâtés, croissants, Danish pastries, and other freshly baked treats—are a perfect choice for breakfast or a light snack between meals. Eastern and Western sweets and chocolates are considered excellent gifts for family visits, birthdays, and weddings. As for ice cream, it is one of El Abd's signature products, renowned for its delicious taste and high-quality production using natural fruit ingredients and preservatives.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2 class="section-title">Our Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="pic/gal1.jpg" alt="1"></div>
+            <div class="gallery-item"><img src="pic/gal2.jpg" alt="2"></div>
+            <div class="gallery-item"><img src="pic/gal3.jpg" alt="3"></div>
+            <div class="gallery-item"><img src="pic/gal4.jpg" alt="4"></div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-flex">
+            <form>
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea placeholder="Your Message" rows="5"></textarea>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+            <div id="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d442055.25120708486!2d30.63025398906252!3d30.04957469999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1458408558123aab%3A0x74f7678edbc4932b!2z2K3ZhNmI2KfZhtmKINin2YTYudio2K8gLSBFbCBBYmQgUGF0aXNzZXJpZQ!5e0!3m2!1sen!2seg!4v1773695534285!5m2!1sen!2seg" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="social-icons">
+                <a href="https://www.facebook.com/ElAbdPatisserieEgypt/" target="_blank"><img src="pic/facebook.png" alt="FB" class="social-img"></a>
+                <a href="https://www.instagram.com/elabdpatisserie/?hl=en" target="_blank"><img src="pic/instagram.png" alt="IG" class="social-img"></a>
+                <a href="https://www.youtube.com/channel/UCkRGhXlpCMCEUFP-lnHPdDg" target="_blank"><img src="pic/youtube.png" alt="YT" class="social-img"></a>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Terms of Service</a> | 
+                <a href="#">Refund Policy</a>
+            </div>
+
+            <div class="copyright">
+                <p>© 2026 <strong>El Abd Patisserie</strong>. All Rights Reserved.</p>
+                <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.7;">Made with ❤️ for dessert lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
